@@ -164,9 +164,3 @@ The client app will open automatically at `http://localhost:3000`.
 | `PUT` | `/api/canvas/share/:id` | Share canvas with user by email |
 | `PUT` | `/api/canvas/unshare/:id` | Revoke user access from canvas |
 | `DELETE` | `/api/canvas/delete/:id` | Delete canvas (Owner only) |
-
----
-
-## License
-
-MIT License
